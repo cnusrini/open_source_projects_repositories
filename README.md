@@ -59,6 +59,10 @@ flowchart LR
 
 * **[`formulary-audit-pdf-vs-machine-readable`](https://github.com/cnusrini/formulary-audit-pdf-vs-machine-readable.git):** Deterministic DuckDB/Arrow reconciliation engine auditing ACA/CMS human-readable formulary PDFs against machine-readable `drugs.json` feeds and prior-authorization policies by RxNorm ID (`v0.4.0`).
 
+### Additional Repositories
+
+* **[`excipio`](https://github.com/cnusrini/excipio.git)**
+
 ---
 
 ## End-to-End Integration Example
