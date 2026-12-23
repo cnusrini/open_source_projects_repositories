@@ -54,7 +54,7 @@ flowchart LR
 | **3** | **[`rx-embed-align`](https://github.com/cnusrini/rx-embed-align.git)** | **Contrastive ML Drug Entity Resolution:** Resolves noisy, abbreviated pharmacy text to canonical RxNorm concepts using ontology hard-negative mining & HNSW search. | PyTorch, Sentence-Transformers, FAISS/HNSW, ONNX | **Active (`v0.1`)** |
 | **4** | **[`sig-seq2seq`](https://github.com/cnusrini/sig-seq2seq.git)** | **Neuro-Symbolic `Sig` Parser & Dose Guardrail:** Translates messy prescription shorthand & multi-phase tapers into structured JSON and HL7 FHIR `Dosage` with UCUM safety checks. | PyTorch, `ByT5`, ONNX Runtime, Pint/UCUM, FHIR | **Planned** |
 | **5** | **[`fhir-derm-pa`](https://github.com/cnusrini/fhir-derm-pa.git)** | **HL7 FHIR R4/R5 Bundle & Step-Therapy Engine:** Compiles dermatology clinical bundles, validates RxNorm/SNOMED/LOINC/UCUM bindings & evaluates YAML step-therapy policies. | Python, `fhir.resources`, PyYAML, Pydantic | **In Development** |
-| **6** | **[`excipio`](https://github.com/cnusrini/excipio.git)** | — | — | — |
+| **6** | **[`excipio`](https://github.com/cnusrini/excipio.git)** | **Excipient & Contact-Allergen Graph:** Streams FDA DailyMed SPL XML and connects inactive drug ingredients identified by UNII with patch-test allergens to support dermatology and pharmacy safety. | Apache Arrow, SPL XML, UNII | **Initial Repository** |
 
 ### Companion Regulatory Audit Repository
 
